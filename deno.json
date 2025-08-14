@@ -1,6 +1,38 @@
 {
+  "fmt": {
+    "useTabs": false,
+    "lineWidth": 80,
+    "indentWidth": 4,
+    "semiColons": true,
+    "singleQuote": true,
+    "proseWrap": "always",
+    "include": [
+      "src/",
+      "tests/"
+    ],
+    "exclude": [
+      "dist/",
+      "node_modules/",
+      "*.json"
+    ]
+  },
   "tasks": {
-    "dev": "deno run --watch main.ts"
+    "doc": {
+      "description": "Deno create documentation command",
+      "command": "deno doc --html --name='structured logger' mod.ts"
+    },
+    "dev": {
+      "description": "Deno dev command",
+      "command": "deno run -A --watch ./src/main.ts"
+    },
+    "fmt": {
+      "description": "Deno format files command",
+      "command": "deno fmt"
+    },
+    "lint": {
+      "description": "Deno lint files command",
+      "command": "deno lint"
+    }
   },
   "imports": {
     "@std/assert": "jsr:@std/assert@1"
