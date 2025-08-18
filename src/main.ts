@@ -1,4 +1,4 @@
-import { Logger } from './utils/structured_logger/mod.ts';
+import { Logger } from './deps.ts';
 
 export function add(a: number, b: number): number {
     return a + b;

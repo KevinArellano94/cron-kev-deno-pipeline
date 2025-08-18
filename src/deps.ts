@@ -1,0 +1,1 @@
+export { Logger } from 'https://raw.githubusercontent.com/KevinArellano94/structured_logger/master/mod.ts';
